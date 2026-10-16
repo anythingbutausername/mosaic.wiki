@@ -28,3 +28,6 @@ handle both import and export functions.
 
 ### Load.js 
 handle specific task loading, modification, saving and attachment CRUD.
+
+### style.css
+Handles CSS code that gives the UI that skeuomorphic feel.
