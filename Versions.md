@@ -1,3 +1,5 @@
+This page includes all versions released and in-development for Mosaic. 
+
 ## 0.1
 Initial Release:
 * Added task CRUD
