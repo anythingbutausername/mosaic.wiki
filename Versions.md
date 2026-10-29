@@ -8,7 +8,7 @@ Initial Release:
 * Added to-do list live updates
 
 
-##0.2
+## 0.2
 Coming features:
 * Mosaic now verifies each file attached to it (for security reasons)
 * Added sorting and search abilities
